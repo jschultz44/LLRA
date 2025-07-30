@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Memory/log/cache data
+memory/*.log
+*.sqlite3
+*.db
+*.log
+
+# Environment/venv
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# System files
+.DS_Store
+*.swp
+
