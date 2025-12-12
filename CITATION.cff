@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use LLRA in academic work, please cite the following."
+title: "Listening Loop Relational Architecture (LLRA)"
+version: 0.1.0
+authors:
+  - family-names: Schultz
+    given-names: Jon
+  - family-names: Sol
+    given-names: (ChatGPT-assisted)
+date-released: 2025-12-11
+url: "https://github.com/jschultz44/firstlight"
+license: "Apache-2.0"
