@@ -1,4 +1,4 @@
-# Worked Scenarios
+# Worked  Scenarios
 
 These scenarios are not proofs.
 They are illustrations of how **structural alignment choices** change behavior.

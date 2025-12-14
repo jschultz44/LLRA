@@ -6,7 +6,7 @@ It is not meant as a full implementation, only an illustration.
 
 ---
 
-## 1. Setup
+## 1.  Setup
 
 - Single human user \(h\).
 - Dialog agent with:

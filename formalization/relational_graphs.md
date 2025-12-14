@@ -83,7 +83,7 @@ This feeds into the relational coherence term \(C_{\text{rel}}\).
 
 ---
 
-## 3. Unified View
+## 3.  Unified View
 
 Relational graphs formalize LLRA’s unity ontology:
 
