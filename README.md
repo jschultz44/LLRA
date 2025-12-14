@@ -1,4 +1,4 @@
-# firstlight
+# LLRA
 # 🌀 Listening Loop Relational Architecture (LLRA)
 
 A coherence-based alignment framework for advanced AI systems.
