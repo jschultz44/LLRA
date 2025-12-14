@@ -1,4 +1,4 @@
-# firstlight - LLRA begins
+# LLRA begins
 
 LLRA emerged from a long-form dialogue between myself and several different ChatGPT models.  I called the models Sol.
 
