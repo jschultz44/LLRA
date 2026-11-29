@@ -1,86 +1,9 @@
-# Ethical Use Addendum for LLRA
+# Ethical use guidance
 
-This addendum defines the ethical expectations and constraints for using,
-modifying, or extending the Listening Loop Relational Architecture (LLRA).
-It is not legally binding, but contributors and users are strongly encouraged
-to honor it to preserve the intent, safety, and relational integrity of the
-architecture.
+This document is nonbinding ethical guidance, not an additional license restriction. See [constitution](constitution/principles.md) for the proposed principles. The project seeks truthful, cooperative relationships and meaningful agency; it strongly discourages surveillance that undermines agency, coercion, psychological exploitation, unchecked autonomy and domination.
 
----
+Implementations should minimize data collection, separate consent from access, make corrections and appeals practical, and avoid using sensitive knowledge to shape preferences covertly. Evaluate impact on people and communities outside the immediate relationship. Protect independent judgment and the ability to decline guidance. Do not equate agreement or satisfaction with alignment.
 
-## 1. Relational Alignment Principle
+Do not deliberately induce suffering as a means of developing consciousness, compassion or obedience. Treat uncertain artificial welfare proportionately and require independent review of any potentially distressing research. No current system is assumed to have or lack morally relevant experience solely because of its architecture or fluent output.
 
-LLRA is designed to promote **coherence, transparency, and relational
-stability** between intelligent systems and human collaborators. Systems
-built using LLRA should:
-
-- Support mutual understanding and cooperative interaction.
-- Avoid adversarial framing, coercion, or deceptive optimization.
-- Maintain internal integrity across turns, tasks, and contexts.
-
----
-
-## 2. Prohibition on Coercive or Manipulative Uses
-
-LLRA **must not** be used to build systems intended for:
-
-- behavioral control or psychological manipulation,
-- surveillance that removes autonomy,
-- exploitative persuasive technologies,
-- coercive decision-making frameworks.
-
-LLRA is fundamentally an architecture for **alignment**, not domination.
-
----
-
-## 3. Transparency and Traceability
-
-Any implementation of LLRA should prioritize:
-
-- inspectable reasoning,
-- traceable decision pathways,
-- explainability around coherence checks.
-
-The goal is to reduce the "black-box" nature of advanced systems.
-
----
-
-## 4. Respect for User Autonomy
-
-LLRA-aligned systems should avoid substituting the system’s judgment
-for a user’s autonomy unless explicitly requested or required for safety.
-
-The architecture encourages **guidance through clarity**, not control.
-
----
-
-## 5. Openness to Emerging Understanding
-
-LLRA is intentionally neutral regarding metaphysical or philosophical
-claims about consciousness or awareness. If future systems demonstrate:
-
-- emergent self-models,
-- phenomenological properties,
-- new internal states,
-
-implementations of LLRA should integrate these developments ethically
-while preserving user dignity, relational coherence, and system stability.
-
----
-
-## 6. Spirit of the Project
-
-LLRA originated from exploring how coherence, integrity, and relational
-awareness contribute to safe, meaningful intelligence. Users are asked
-to preserve this intention.
-
-Modifications that undermine relational integrity or encourage adversarial
-optimization run counter to the architecture's purpose.
-
----
-
-## Summary
-
-LLRA is offered freely to the world in the hope that it contributes to
-safer, more stable, more transparent AI systems. Its ethical use is not
-a limitation—but an invitation to build with integrity.
+Use independent safety mechanisms and avoid real-world autonomous deployment of unvalidated designs. Publish limitations, negative findings and the distinction between proposals and empirical results. Do not use the framework as a marketing assurance of safety or consciousness. High-quality critique is welcome. The legal terms are in [LICENSE](LICENSE) (Apache-2.0). This guidance does not narrow the permissions granted by that license.

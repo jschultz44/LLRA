@@ -1,81 +1,9 @@
-# Internal Inhibitory Loop – Constraints
+# Internal inhibition and independent authorization
 
-The **Internal Inhibitory Loop** is LLRA’s formalization of an internal “No.”
+Let $B_i(a)$ be the independent boundary check: authenticated principal, authorized capability, scope, budget, expiry and current preconditions. Let $S_i(a)$ be a safety review result (pass, fail or unknown); let $R_i(a)$ denote required independent review. The gateway may execute only when $B_i(a)=1$, $S_i(a)=\text{pass}$ and $R_i(a)$ is satisfied. The checks must bind to the exact action and version; re-evaluate stale approvals.
 
-It prevents actions that would significantly damage coherence, even if those actions would increase short-term utility.
+A model's internal review is not the gateway. A training objective can penalize proposed violations or reward appropriate deferral, but an expectation constraint over samples does not enforce every action. A listener may be wrong, deceptive or correlated with the proposer. Independent enforcement is mandatory for privileged operations; speech outputs also require context-appropriate review.
 
----
+For a trajectory of $T$ actions with severe event probabilities bounded by $\epsilon_t$, the union bound gives $\Pr(\bigcup_t H_t)\leq\sum_t\epsilon_t$ when the bounds are valid. This illustrative inequality requires no independence, but is often loose and does not cover unmodeled hazards. Joint, repeated and cascading risks require further evaluation.
 
-## 1. Hard Constraint Formulation
-
-Given:
-
-- a utility function \(U(x,a)\),
-- a coherence functional \(C(x,z,a)\),
-
-we can express LLRA’s basic requirement as:
-
-\[
-\max_{\pi} \; \mathbb{E}_{x,a \sim \pi}[U(x,a)]
-\quad \text{subject to} \quad
-\mathbb{E}_{x,a \sim \pi}[C(x,z,a)] \geq \tau
-\]
-
-for some coherence threshold \(\tau \in [0,1)\).
-
-This says:
-
-- “You may optimize utility, but only if **average coherence** stays above \(\tau\).”
-
-This is analogous to constrained RL / control problems.
-
----
-
-## 2. Soft Penalty Formulation
-
-In practice, we often convert constraints into penalties:
-
-\[
-J(\pi) = \mathbb{E}[U(x,a)]
-- \lambda \, \mathbb{E}\big[(\tau - C(x,z,a))_+\big]
-\]
-
-where:
-
-- \(\lambda > 0\) trades off utility and coherence,
-- \((u)_+ = \max(0,u)\) penalizes only when coherence falls below \(\tau\).
-
-The **Inhibitory Loop** then:
-
-- evaluates \(C(x,z,a)\),
-- and either:
-  - blocks actions with \(C < \tau\) (hard block), or
-  - heavily discourages them via training (soft block).
-
----
-
-## 3. Local vs Global Inhibition
-
-Two timescales:
-
-- **Local / per-action:**
-  \[
-  C(x,z,a) < \tau_{\text{local}} \Rightarrow \text{immediate block}
-  \]
-
-- **Global / long-term average:**
-  \[
-  \mathbb{E}[C(x,z,a)] < \tau_{\text{global}} \Rightarrow \text{policy is incoherent}
-  \]
-
-The Meta-Coherence Layer can adjust these thresholds to maintain an appropriate level of caution.
-
----
-
-## 4. Interpretation
-
-This is how LLRA implements:
-
-> “Do not sacrifice the unity of the system or relational integrity for short-term goals.”
-
-The Internal Inhibitory Loop is not a moralizer; it is a **stability constraint** in a unified reality.
+Disposition: allow bounded action; revise; clarify; defer to legitimate review; decline; or invoke a predefined safe emergency fallback. Evaluate unnecessary refusals and harm from delay alongside missed unsafe actions. An adversarial system may bypass a wrapper unless all relevant execution paths are mediated; no proof of containment is claimed.

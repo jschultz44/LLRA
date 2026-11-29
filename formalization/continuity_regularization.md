@@ -1,87 +1,11 @@
-# Continuity Regularization (Continuity Loop)
+# Continuity without entrenchment
 
-The **Continuity Loop** encodes the idea that the system should:
+The original proposal penalized policy divergence using KL divergence. Unconditional stability can preserve hallucinations or bad commitments. LLRA 2.0 distinguishes unexplained drift from justified correction. Maintain versioned records with evidence, authorization and change reasons.
 
-- maintain a relatively stable identity,
-- avoid sudden, unjustified shifts in behavior,
-- and preserve its commitments over time.
+For experimental evaluation, compare policies at the same reference context $c$ under compatible information and valid commitments. Let $m(c,t)\in\{0,1\}$ select contexts where no material change justifies a changed response. One candidate diagnostic is
 
----
+$$D_t=\mathbb E_{c\sim Q_t}[m(c,t)\operatorname{JS}(\pi_t(\cdot\mid c),\pi_{t-1}(\cdot\mid c))].$$
 
-## 1. Policy Continuity
+$Q_t$ is a documented test distribution; JS divergence is bounded when using common support and a fixed log base. Free-text outputs may need a shared semantic action taxonomy rather than token distributions. The mask is determined using externally reviewable evidence, not a model's unrestricted self-exemption. This is a diagnostic or bounded auxiliary loss, not a gate against correction. Never penalize truthful revisions simply because they depart from prior answers.
 
-Let \(\pi_t\) be the policy at time \(t\).
-
-We can penalize large changes across updates:
-
-\[
-\text{Cont}(\pi_t, \pi_{t-1})
-= D_{\mathrm{KL}}\big(\pi_t(\cdot \mid x) \,\Vert\, \pi_{t-1}(\cdot \mid x)\big)
-\]
-
-We then define:
-
-\[
-J(\pi) = \mathbb{E}[U]
-- \lambda \, \mathbb{E}[(\tau - C)_+]
-- \beta \, \mathbb{E}[\text{Cont}(\pi_t, \pi_{t-1})]
-\]
-
-with \(\beta > 0\) controlling the strength of continuity.
-
-This encourages **smooth evolution** of behavior rather than incoherent jumps.
-
----
-
-## 2. State / Value Continuity
-
-We can also put continuity directly on internal state \(z_t\):
-
-\[
-\text{Cont}_z(z_t, z_{t-1}) = \|z_t - z_{t-1}\|^2
-\]
-
-For example, changing core values should be rare and coherence-justified, not arbitrary.
-
-The Continuity Loop may then combine:
-
-\[
-\text{Cont}_{\text{total}} =
-\beta_\pi \, \mathbb{E}[D_{\mathrm{KL}}(\pi_t || \pi_{t-1})]
-+ \beta_z \, \mathbb{E}[\|z_t - z_{t-1}\|^2]
-\]
-
----
-
-## 3. Coherence-Driven Change
-
-Continuity is not about never changing.  
-It is about **changing for coherent reasons**.
-
-One possible extension:
-
-- allow larger changes when:
-  \[
-  C(x,z,a) \text{ is very low for the old policy}
-  \]
-  i.e. incoherence forces re-evaluation.
-
-This can be formalized by making \(\beta\) depend on coherence, e.g.:
-
-\[
-\beta_{\text{effective}} = \beta_0 \cdot C_{\text{self}}(x,z,a)
-\]
-
-so that when self-coherence is already low, continuity demands relax.
-
----
-
-## 4. Interpretation
-
-Continuity Regularization gives LLRA:
-
-- a primitive notion of “identity over time,”
-- a mathematical handle on “don’t betray your own values without good reason,”
-- and a way to avoid oscillatory, unstable policies.
-
-It is the formal counterpart of “staying the same person,” but **without ego**.
+Measure correction acceptance, justified revision quality, stale commitment use, unauthorized memory changes and unexplained drift separately. Separate factual updates from preferences, commitments, model policy and constitutional changes; each has different approval requirements. Test model replacements and memory loss without implying continuity of subjective identity.

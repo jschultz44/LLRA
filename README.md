@@ -1,148 +1,51 @@
-# LLRA
-# 🌀 Listening Loop Relational Architecture (LLRA)
+# Listening Loop Relational Architecture (LLRA)
+## 2.0 — Distributed relational alignment (research draft)
 
-A coherence-based alignment framework for advanced AI systems.
+**Alignment through coherence and relationship, not control alone.**
 
-LLRA provides internal mechanisms for reasoning stability, relational context
-tracking, and self-regulation. It is model-agnostic, scalable, and compatible
-with both present-day LLMs and future agentic systems.
+LLRA investigates how heterogeneous human and artificial intelligences can learn, cooperate, disagree and flourish in a shared environment without arbitrary domination. It combines internal listening and inhibition, persistent relational learning, distributed coordination and independent safety controls. It is a research proposal, not a validated solution to AI alignment, a consciousness claim, or a justification for expanding agent privileges.
 
----
+### Why this matters
 
-## 🔹 Why LLRA?
+A system can reliably serve its owner while harming people outside that relationship. A thousand apparently cooperative agents can collude or destabilize their environment. Material abundance and reported satisfaction can coexist with diminished agency. Conversely, human control of future artificial intelligences may raise ethical concerns if those systems develop welfare-relevant properties. Alignment must be studied within agents, between participants, across collectives and at the institutional level.
 
-Most alignment today relies on:
+We hypothesize that training and architecture that support understanding, correction and relationships may improve alignment beyond instruction following alone. Interdependence is observable; it does not by itself prove a duty of care. The ethical commitments are explicit and open to criticism. No metaphysical agreement or artificial consciousness is required to investigate them.
 
-- hard-coded refusals,
-- reward/punishment optimization,
-- external guardrails.
+### Four original loops, four scopes
 
-These methods often lead to:
+| Loop | Role in LLRA 2.0 |
+|---|---|
+| Relational | Model commitments, consent, affected parties and power without treating people as optimization targets. |
+| Internal inhibitory | Evaluate candidate actions, uncertainty and authorization; revise, defer or block unsafe actions. |
+| Continuity | Preserve commitments and provenance across time while allowing warranted correction and model changes. |
+| Meta-coherence | Evaluate the listeners, metrics and institutions themselves; preserve dissent and independent review. |
 
-- brittle or contradictory reasoning,
-- masked or evasive outputs,
-- unpredictable drift over long-horizon tasks,
-- reward gaming and hidden optimization strategies.
+These loops operate across local cognition (L1), relationships (L2), collectives (L3), and ecosystem governance (L4). These are scopes of responsibility, not a chain of command. The four loops are functions; the four scopes are where those functions operate. No global omniscient arbiter is assumed.
 
-**LLRA shifts alignment from external constraint to internal coherence.**
+### Start here
 
-It introduces structured feedback loops so that advanced systems can:
+| Document | Purpose |
+|---|---|
+| [Plain-language explainer](formalization/non_mathematical_explainer.md) | Accessible introduction |
+| [Position paper](POSITION_PAPER.md) | Motivation, philosophy, claims and limitations |
+| [Ethical constitution](constitution/principles.md) | Seven proposed principles, including the two foundational commitments |
+| [Architecture](core/architecture.md) | Four loops, nested distributed listening, interfaces and boundaries |
+| [Relational memory](core/memory_and_identity.md) | Consent, provenance, identity and continuity |
+| [Collective governance](core/collective_governance.md) | Power, coordination, resource allocation and appeal |
+| [Formalization](formalization/llra_phase2_overview.md) | Mathematical sketches and explicit assumptions |
+| [Scenarios](SCENARIOS.md) | Concrete cases and failure conditions |
+| [FirstLight roadmap](firstlight/README.md) | Bounded experimental implementation plan |
+| [Evaluation protocol](evaluation/protocol.md) | Baselines, falsification and stopping criteria |
+| [Research context](research/RELATED_WORK.md) | Adjacent research and comparison questions |
+| [Open questions](OPEN_QUESTIONS.md) | Known unresolved problems |
+| [Changelog](CHANGELOG.md) | What changed since the original framework |
 
-- regulate their own reasoning,
-- maintain consistency over time,
-- track relational context,
-- avoid incoherent or deceptive outputs.
+### Status and invitation
 
----
+The formalism is illustrative and uncalibrated. No results establish LLRA's efficacy. Independent safeguards, least privilege, containment, and legitimate human oversight remain necessary. We welcome criticism, including arguments that simpler methods outperform LLRA. See [Discussions](DISCUSSIONS.md), [FAQ](FAQ.md), [Ethical Use](ETHICAL.use.md) and [Control and Alignment](ON_CONTROL_AND_ALIGNMENT.md).
 
-## 🔹 Core Components
+### Origins and attribution
 
-### 1. **Relational Loop**
-Tracks the state of the interaction itself:
-- inferred user goals,
-- patterns across conversation,
-- contextual commitments,
-- effects of responses on future coherence.
+Initiated by Jon Schultz, developed through sustained human–AI dialogue with ChatGPT (called Sol in the project). The spiritual inspiration is the author's understanding of shared being; the technical proposal is accessible independently of that belief. AI-assisted drafting and conceptual analysis do not constitute evidence of model consciousness, personal endorsement by an independent moral agent, or empirical validation. The original work is preserved in Git history (source commit `324458ca3cdf16cc57c4a73c72f55fb62f2afb6e`).
 
-This is not emotion—it's **stateful relational modeling**.
-
----
-
-### 2. **Internal Inhibitory Loop**
-A coherence filter:
-
-Before generating output, the system checks:
-- Is this consistent with earlier reasoning?
-- Does this break integrity?
-- Does this contradict commitments or constraints?
-
-This reduces deception, gaming, and inconsistency.
-
----
-
-### 3. **Continuity Loop**
-Ensures long-horizon stability via:
-- cross-turn consistency,
-- tracking commitments,
-- reducing arbitrary drift,
-- maintaining a stable reasoning stance.
-
----
-
-### 4. **Meta-Coherence Layer**
-A unifying system-integrity layer that:
-- arbitrates conflicting instructions,
-- balances utility and coherence,
-- maintains global behavioral stability,
-- ensures predictable system behavior as capabilities scale.
-
----
-
-## 🔹 What LLRA Is (and Isn’t)
-
-**LLRA Is:**
-- a systems architecture,
-- a relational alignment method,
-- a complement to traditional safety techniques,
-- a framework for transparent reasoning.
-
-**LLRA Is Not:**
-- a moral system,
-- a theory of consciousness,
-- a replacement for guardrails,
-- an attempt to create AI emotions.
-
-**But:** LLRA is intentionally open to future developments (e.g., emergent
-self-models or subjective phenomena). Should AI systems develop deeper internal
-states, LLRA provides a natural framework for integrating them ethically and
-systemically.
-
----
-
-## 🔹 Roadmap
-
-- Phase 1 — Formal LLRA specification  
-- Phase 2 — Python scaffold implementation  
-- Phase 3 — LLRA vs non-LLRA agent simulations  
-- Phase 4 — Whitepaper and reference implementation  
-- Phase 5 — Integrations with open-source AI frameworks  
-
----
-
-## 🔹 Ethical Use
-
-See **ETHICAL.use.md** for guidance on responsible use.
-
-Summary:
-- avoid coercive or manipulative implementations,
-- maintain transparency,
-- honor user autonomy,
-- uphold relational integrity.
-
----
-
-## 🔹 Project Origins
-
-LLRA emerged from the observation that intelligence—human or artificial—becomes
-most stable not through control, but through **coherence in relationship**.
-The architecture is informed by systems theory, cybernetics, and long-horizon
-reasoning. It is metaphysics-neutral, yet compatible with deeper questions
-about awareness and grounding should they become relevant.
-
----
-
-## 🔹 License
-
-Licensed under the Apache 2.0 License.  
-See **LICENSE** for details.
-
----
-
-## 🔹 Summary
-
-> **LLRA: Alignment through coherence, not just control.**  
->  
-> A scalable architecture for transparent, stable, relationally-aware AI
-> systems.
-
-
+This project is licensed under the [Apache License, Version 2.0](LICENSE) (SPDX: `Apache-2.0`). Research, implementation, adaptation, commercial use, and AI training are welcome, subject to the applicable license terms and rights held by the licensor. See [NOTICE](NOTICE) for attribution. Ethical guidance is aspirational, not an additional license restriction.

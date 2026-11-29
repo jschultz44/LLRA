@@ -1,12 +1,11 @@
 cff-version: 1.2.0
-message: "If you use LLRA in academic work, please cite the following."
-title: "Listening Loop Relational Architecture (LLRA)"
-version: 0.1.0
+message: "If you discuss or build on LLRA, please cite this research draft."
+title: "Listening Loop Relational Architecture (LLRA): Distributed Relational Alignment"
+version: "2.0-draft"
 authors:
   - family-names: Schultz
     given-names: Jon
-  - family-names: Sol
-    given-names: (ChatGPT-assisted)
-date-released: 2025-12-11
-url: "https://github.com/jschultz44/firstlight"
+repository-code: "https://github.com/jschultz44/LLRA"
+url: "https://github.com/jschultz44/LLRA"
+abstract: "A research proposal for listening, relational learning, non-domination and distributed alignment. Developed with ChatGPT (Sol); not empirically validated."
 license: "Apache-2.0"

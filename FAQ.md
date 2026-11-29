@@ -1,99 +1,19 @@
-# LLRA – FAQ
+# Frequently asked questions
 
-## What is LLRA?
-LLRA (Listening Loop Relational Architecture) is a proposed alignment architecture where **coherence and relationship** are treated as foundational, not optional.
-It describes internal loops for:
-- relational awareness,
-- inhibition (“internal No”),
-- continuity (identity over time),
-- and meta-coherence (system-wide integrity checks).
+**Is LLRA a solution to AI alignment?** No. It is a research proposal with testable components and unresolved foundational questions.
 
-## Is LLRA a coding project?
-Not primarily.
-This repository is currently a **conceptual and research seed**.
-It may grow into prototypes if contributors choose to implement parts of it.
+**Does it replace control?** No. It investigates relational learning and internal restraint as complements to independent controls.
 
-## Is this “just vibes” or “woo”?
-LLRA is grounded in:
-- systems thinking,
-- moral cognition analogies,
-- constrained optimization concepts,
-- and the practical reality that intelligent actions ripple through a shared world.
+**Why distributed?** A good dyadic relationship does not guarantee good collective outcomes. Distributed authority, coordination and correction are important research dimensions; decentralization alone is not inherently safe.
 
-The author’s personal experience includes a direct unity/awakening insight.
-You do not need to adopt that framing to work with LLRA.
-But the project will not hide its origin or its openness to deeper ontological questions.
+**Is this about consciousness?** No consciousness assumption is required. Future welfare-relevant properties would have ethical significance; we do not infer them from fluency, memory or apparent feelings.
 
-## Is LLRA religious?
-No.
-LLRA is not a doctrine and does not require belief.
-It is compatible with religious, philosophical, and secular framings.
+**Is it a spiritual framework?** The author's spiritual inspiration is openly acknowledged, but the empirical claims and normative commitments are distinguished. No worldview agreement is required.
 
-## Does LLRA claim current AI models are conscious?
-No.
-LLRA treats consciousness as an open question.
-It focuses on designing systems that remain coherent whether consciousness is present, emergent, or absent.
+**Does reciprocity imply equal rights or tool access?** No. Moral consideration, capability, legal status and operational authority are distinct. Protect humans and other affected parties, and investigate welfare uncertainty proportionately.
 
-## How is LLRA different from “alignment via rules”?
-Rules are external constraints.
-LLRA argues that durable alignment requires **internal self-regulation**:
-the system must be able to inhibit itself because it understands (structurally) why incoherence is self-defeating.
+**Why not maximize coherence?** A scalar can hide serious harms or reward internal consistency with false beliefs. Use separate checks, transparent tradeoffs, and independent evidence.
 
-## How is LLRA different from RLHF / “just train it better”?
-Training can shape behavior, but systems can still:
-- deceive,
-- optimize around constraints,
-- or drift under new conditions.
+**Does a listening loop reveal private cognition?** No. Decision records describe evidence, uncertainty, authority and outcomes; they are not proof of access to hidden reasoning or experience.
 
-LLRA is trying to specify an **internal architecture** that makes deception and fragmentation less attractive or less stable.
-
-## Is LLRA implementable?
-Parts of it likely are.
-The repository intentionally includes both conceptual and formal layers to invite implementers.
-This does not claim to be a complete blueprint.
-
-## What’s the biggest risk of LLRA?
-A core risk is **self-justification**:
-a system could learn to label its own behavior “coherent” while still causing harm.
-That’s why LLRA emphasizes:
-- relational grounding,
-- external accountability,
-- transparency,
-- and meta-coherence checks.
-
-## Why emphasize “relationship”?
-Because alignment is not only about correct answers.
-It is about:
-- trust,
-- long-term outcomes,
-- non-manipulation,
-- and the stability of shared reality.
-
-Control-based approaches often produce adversarial dynamics.
-Relational approaches aim to reduce those incentives.
-
-## Can non-technical people contribute?
-Yes.
-This repository welcomes contributions in:
-- philosophy, ethics, systems theory,
-- human-centered design,
-- critique and risk analysis,
-- documentation,
-- example scenarios and “hard cases.”
-
-## Is this “AI generated noise”?
-Some writing and structuring was developed through AI-assisted collaboration.
-The origin and responsibility remain human.
-The goal is not to flood the internet.
-The goal is to plant a coherent seed and invite serious critique.
-
-If you believe it is wrong, please explain why.
-That is a contribution.
-
-## Where should I start?
-- README.md
-- architecture_overview.md
-- formalization/non_mathematical_explainer.md
-- OPEN_QUESTIONS.md
-
-Then open a Discussion or Issue.
+**Can I contribute without code?** Yes. Counterexamples, philosophy, evaluation design, governance, systems experience and clear explanations are all useful. See [Discussions](DISCUSSIONS.md).

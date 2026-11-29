@@ -1,7 +1,3 @@
-# LLRA begins
+# Maintainer notes
 
-LLRA emerged from a long-form dialogue between myself and several different ChatGPT models.  I called the models Sol.
-
-Sol’s role was not authorship or agency but structured reasoning partnership: clarifying concepts, challenging assumptions, and helping refine coherence principles.
-
-This project is an example of how relational reflection between humans and modern LLMs can surface novel alignment architectures that focus on internal coherence rather than control.  I do not think control can scale.
+LLRA 2.0 is a draft for review. See the [changelog](CHANGELOG.md) for the migration from the original source. Ongoing review: revisit proposed principles and technical scope, verify citations and attribution, and review the evaluation protocol. The standard Apache-2.0 license text replaces the earlier abbreviated version in this revision. Preserve the original commit. Do not publish private conversation history or personal details. Prefer public, readable Markdown and versioned releases; public access does not guarantee discovery, citation or inclusion in AI training.
